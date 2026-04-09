@@ -1,8 +1,0 @@
-2. Pseudokod: Weight Converter (重量转换)
-MULA (BEGIN / 开始)
-SET conversion_rate = 0.454.
-INPUT berat dalam pounds (请输入以磅为单位的重量).
-HITUNG (CALCULATE) kilograms = pounds $\times$ conversion_rate.
-DISPLAY hasil pertukaran dalam kilograms (公斤).
-PAUSE sistem supaya user boleh baca output.
-TAMAT (END / 结束)

@@ -1,0 +1,20 @@
+# Abaikan semua benda dulu
+*
+
+# Kecualikan folder (supaya Git boleh masuk dalam folder)
+!*/
+
+# Benarkan file .cpp
+!*.cpp
+
+# Benarkan semua jenis image
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+
+# Benarkan file .exe (seperti yang awak minta)
+!*.exe
+
+# Benarkan file .gitignore itu sendiri
+!.gitignore
