@@ -1,0 +1,16 @@
+3. Pseudokod: Arithmetic Operations (算术运算)
+MULA (BEGIN / 开始)
+DECLARE num1, num2 sebagai integer.
+INPUT num1 (第一个整数) dan num2 (第二个整数).
+DISPLAY hasil bagi:
+Tambah (Addition / 加法)
+Tolak (Subtraction / 减法)
+Darab (Multiplication / 乘法)
+JIKA (IF) num2 tidak sama dengan 0:
+HITUNG quotient (Hasil Bahagi / 商) = num1 / num2.
+HITUNG remainder (Baki Bahagi / 余数) = num1 MOD num2.
+DISPLAY quotient dan remainder.
+JIKA TIDAK (ELSE):
+DISPLAY "pale hang nak bahagi dgn kosong ! (你头啊！)".
+PAUSE sistem.
+TAMAT (END / 结束)
